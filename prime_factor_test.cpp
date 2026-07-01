@@ -28,3 +28,8 @@ TEST(PrimeFactorTest, Of12ReturnsVectorOf2And2And3)
 {
 	ASSERT_THAT(PrimeFactor(12), ElementsAre(2, 2, 3));
 }
+
+TEST(PrimeFactorTest, Of1ReturnsEmptyVector)
+{
+	ASSERT_THAT(PrimeFactor(1), IsEmpty());
+}
