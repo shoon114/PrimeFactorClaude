@@ -1,6 +1,6 @@
-#include <vector>
+#include "prime_factor.h"
 
-std::vector<int> PrimeFactor(int number)
+std::vector<int> PrimeFactor::Factorize(int number)
 {
 	std::vector<int> factors;
 

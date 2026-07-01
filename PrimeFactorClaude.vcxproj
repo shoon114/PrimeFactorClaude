@@ -146,6 +146,9 @@
     <ClCompile Include="prime_factor_test.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="prime_factor.h" />
+  </ItemGroup>
+  <ItemGroup>
     <None Include="packages.config" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
