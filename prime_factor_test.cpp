@@ -13,3 +13,8 @@ TEST(PrimeFactorTest, Of4ReturnsVectorOf2And2)
 {
 	ASSERT_THAT(PrimeFactor(4), ElementsAre(2, 2));
 }
+
+TEST(PrimeFactorTest, Of3ReturnsVectorOf3)
+{
+	ASSERT_THAT(PrimeFactor(3), ElementsAre(3));
+}
