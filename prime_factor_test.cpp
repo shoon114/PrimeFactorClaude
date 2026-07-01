@@ -23,3 +23,8 @@ TEST(PrimeFactorTest, Of6ReturnsVectorOf2And3)
 {
 	ASSERT_THAT(PrimeFactor(6), ElementsAre(2, 3));
 }
+
+TEST(PrimeFactorTest, Of12ReturnsVectorOf2And2And3)
+{
+	ASSERT_THAT(PrimeFactor(12), ElementsAre(2, 2, 3));
+}
