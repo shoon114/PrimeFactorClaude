@@ -38,3 +38,8 @@ TEST(PrimeFactorTest, Of0ReturnsEmptyVector)
 {
 	ASSERT_THAT(PrimeFactor(0), IsEmpty());
 }
+
+TEST(PrimeFactorTest, OfNegative6ReturnsEmptyVector)
+{
+	ASSERT_THAT(PrimeFactor(-6), IsEmpty());
+}
